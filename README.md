@@ -64,5 +64,169 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Rixl is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://rixl.com
+Rixl provides a media infrastructure platform enabling teams to build video, image, and feed experiences. The service offers scalable APIs for content ingestion, processing, storage, and delivery, supporting real‑time streaming, transcoding, and asset management across cloud environments.
+
+**Areas:** Media · Video · Image · Streaming · API
+
+## Rixl on APIs.io
+
+Everything profiled for Rixl is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rixl-com/](https://apis.io/providers/rixl-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (46)
+
+- [Rixl Cloud API](https://apis.io/apis/rixl-com/rixl-cloud-api/) — Customer‑facing REST API for the Rixl platform providing video and image upload, processing, delivery, and analytics.
+- [Rixl Access Policies API](https://apis.io/apis/rixl-com/rixl-com-access-policies-api/) — Authorization policies and identity assignments.
+- [Rixl Activity API](https://apis.io/apis/rixl-com/rixl-com-activity-api/) — Audit records of actions taken in an organization.
+- [Rixl API Keys API](https://apis.io/apis/rixl-com/rixl-com-api-keys-api/) — Create and manage API keys.
+- [Rixl Audio Tracks API](https://apis.io/apis/rixl-com/rixl-com-audio-tracks-api/) — Manage audio tracks attached to videos.
+- [Rixl Batch Uploads API](https://apis.io/apis/rixl-com/rixl-com-batch-uploads-api/) — Create many video and image uploads in one call, for migrations from other platforms.
+- [Rixl Blog API](https://apis.io/apis/rixl-com/rixl-com-blog-api/) — Blog posts and subscriber broadcasts.
+- [Rixl Chapters API](https://apis.io/apis/rixl-com/rixl-com-chapters-api/) — Define chapter markers within videos.
+- [Rixl Client Credentials API](https://apis.io/apis/rixl-com/rixl-com-client-credentials-api/) — Server-to-server client credentials.
+- [Rixl Custom Domains API](https://apis.io/apis/rixl-com/rixl-com-custom-domains-api/) — Verify and manage organization custom domains.
+- [Rixl Dashboards API](https://apis.io/apis/rixl-com/rixl-com-dashboards-api/) — Aggregated dashboard metrics.
+- [Rixl Email API](https://apis.io/apis/rixl-com/rixl-com-email-api/) — Transactional and notification email delivery.
+- [Rixl Events API](https://apis.io/apis/rixl-com/rixl-com-events-api/) — Track and query raw analytics events.
+- [Rixl Feed Analytics API](https://apis.io/apis/rixl-com/rixl-com-feed-analytics-api/) — Reach and engagement metrics for feeds.
+- [Rixl Feeds API](https://apis.io/apis/rixl-com/rixl-com-feeds-api/) — Organize content into feeds.
+- [Rixl Funnels API](https://apis.io/apis/rixl-com/rixl-com-funnels-api/) — Conversion funnel analysis.
+- [Rixl Heatmaps API](https://apis.io/apis/rixl-com/rixl-com-heatmaps-api/) — Interaction and attention heatmaps.
+- [Rixl Image Analytics API](https://apis.io/apis/rixl-com/rixl-com-image-analytics-api/) — Views and engagement metrics for images.
+- [Rixl Images API](https://apis.io/apis/rixl-com/rixl-com-images-api/) — Upload, manage, and deliver images.
+- [Rixl Invitations API](https://apis.io/apis/rixl-com/rixl-com-invitations-api/) — Invite people into organizations by email, and accept or decline invitations.
+- [Rixl Invoices API](https://apis.io/apis/rixl-com/rixl-com-invoices-api/) — Invoices and billing history.
+- [Rixl Languages API](https://apis.io/apis/rixl-com/rixl-com-languages-api/) — Available languages for media localization.
+- [Rixl Memberships API](https://apis.io/apis/rixl-com/rixl-com-memberships-api/) — Organization membership and roles.
+- [Rixl Notification preferences API](https://apis.io/apis/rixl-com/rixl-com-notification-preferences-api/) — Per-organization usage and payment email preferences.
+- [Rixl One-Time Passcodes API](https://apis.io/apis/rixl-com/rixl-com-one-time-passcodes-api/) — Send and verify one-time login codes.
+- [Rixl Organizations API](https://apis.io/apis/rixl-com/rixl-com-organizations-api/) — Organizations the signed-in user belongs to, their profile and audit events.
+- [Rixl Passkeys API](https://apis.io/apis/rixl-com/rixl-com-passkeys-api/) — Register and authenticate with WebAuthn passkeys.
+- [Rixl Payments API](https://apis.io/apis/rixl-com/rixl-com-payments-api/) — Payment methods and charges.
+- [Rixl Plans API](https://apis.io/apis/rixl-com/rixl-com-plans-api/) — Available pricing plans.
+- [Rixl Platform Auth API](https://apis.io/apis/rixl-com/rixl-com-platform-auth-api/) — Platform-level authentication.
+- [Rixl Post Analytics API](https://apis.io/apis/rixl-com/rixl-com-post-analytics-api/) — Engagement and performance metrics for posts.
+- [Rixl Posts API](https://apis.io/apis/rixl-com/rixl-com-posts-api/) — Create and manage posts.
+- [Rixl Projects API](https://apis.io/apis/rixl-com/rixl-com-projects-api/) — Projects that group content and settings.
+- [Rixl Realtime API](https://apis.io/apis/rixl-com/rixl-com-realtime-api/) — Live, real-time activity metrics.
+- [Rixl Sales API](https://apis.io/apis/rixl-com/rixl-com-sales-api/) — Sales and revenue records.
+- [Rixl Sign Ins API](https://apis.io/apis/rixl-com/rixl-com-sign-ins-api/) — Sign in, refresh, and revoke access and refresh tokens.
+- [Rixl Social Providers API](https://apis.io/apis/rixl-com/rixl-com-social-providers-api/) — Connect and manage social and external login providers.
+- [Rixl Subscriptions API](https://apis.io/apis/rixl-com/rixl-com-subscriptions-api/) — Create and manage subscriptions.
+- [Rixl Subtitles API](https://apis.io/apis/rixl-com/rixl-com-subtitles-api/) — Manage subtitle and caption tracks.
+- [Rixl Support Chat API](https://apis.io/apis/rixl-com/rixl-com-support-chat-api/) — Messages exchanged on a support ticket.
+- [Rixl Support Tickets API](https://apis.io/apis/rixl-com/rixl-com-support-tickets-api/) — Raise, track, and close customer support tickets.
+- [Rixl Usage API](https://apis.io/apis/rixl-com/rixl-com-usage-api/) — Metered usage and quotas.
+- [Rixl Users API](https://apis.io/apis/rixl-com/rixl-com-users-api/) — User profiles, names, and account details.
+- [Rixl Video Analytics API](https://apis.io/apis/rixl-com/rixl-com-video-analytics-api/) — Playback and engagement metrics for videos.
+- [Rixl Videos API](https://apis.io/apis/rixl-com/rixl-com-videos-api/) — Upload, manage, and deliver videos.
+- [Rixl Webhooks API](https://apis.io/apis/rixl-com/rixl-com-webhooks-api/) — Outbound webhook endpoints and signed delivery notifications.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Rixl Agentic Access](https://apis.io/agentic-access/rixl-com/rixl-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rixl Com Context](https://apis.io/jsonld/rixl-com/rixl-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Rixl API Rules](https://apis.io/rules/rixl-com/rixl-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Rixl Authentication](https://apis.io/security/rixl-com/rixl-com-authentication/)
+- [Rixl Domain Security](https://apis.io/security/rixl-com/rixl-com-domain-security/)
+- [Rixl Trust Center](https://apis.io/security/rixl-com/rixl-com-trust-center/)
+- [Rixl Vulnerability Disclosure](https://apis.io/security/rixl-com/rixl-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Rixl Plans Pricing](https://apis.io/plans/rixl-com/rixl-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://rixl.com)
+- [Documentation](https://developers.rixl.com)
+- [Getting started](https://developers.rixl.com/home/dashboard/guide)
+- [API reference](https://developers.rixl.com/llms.txt)
+- [Support](https://rixl.com/support)
+- [Changelog](https://rixl.com/changelog)
+- [Blog](https://rixl.com/blog)
+- [Security](https://rixl.com/security)
+- [Compliance](https://rixl.com/security)
+- [Terms of service](https://rixl.com/terms)
+- [Privacy policy](https://rixl.com/privacy)
+- [GitHub](https://github.com/rixlhq)
+
+## API Evangelist rating
+
+**Kin Score 62.9** — strong · rubric 0.27.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 48.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.4 |
+| Developer ergonomics | 70.7 |
+| Access clarity | 55.8 |
+
+**Agent readiness 49.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rixl-com/](https://apis.io/providers/rixl-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rixl: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rixl-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
